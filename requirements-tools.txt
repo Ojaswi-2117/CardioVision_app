@@ -1,0 +1,5 @@
+# only needed to rebuild the 3D assets (tools/make_flow.py)
+scipy
+trimesh
+shapely
+fast-simplification

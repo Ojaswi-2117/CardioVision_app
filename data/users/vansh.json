@@ -1,0 +1,90 @@
+{
+ "name": "Vansh",
+ "created": "2026-10-26 15:03",
+ "patients": [
+  {
+   "id": "1793007216610",
+   "label": "hello",
+   "ts": "26 Oct 15:03",
+   "features": {
+    "Age": 76,
+    "Weight": 75,
+    "Length": 152,
+    "Sex": "Fmale",
+    "BMI": 32.46191135734072,
+    "DM": 1,
+    "HTN": 1,
+    "Current Smoker": 0,
+    "EX-Smoker": 0,
+    "FH": 0,
+    "Obesity": "Y",
+    "CRF": "N",
+    "CVA": "N",
+    "Airway disease": "N",
+    "Thyroid Disease": "N",
+    "CHF": "N",
+    "DLP": "N",
+    "BP": 140,
+    "PR": 80,
+    "Edema": 0,
+    "Weak Peripheral Pulse": "N",
+    "Lung rales": "N",
+    "Systolic Murmur": "N",
+    "Diastolic Murmur": "N",
+    "Typical Chest Pain": 1,
+    "Dyspnea": "Y",
+    "Function Class": 3,
+    "Atypical": "N",
+    "Nonanginal": "N",
+    "Exertional CP": "N",
+    "LowTH Ang": "N",
+    "Q Wave": 0,
+    "St Elevation": 0,
+    "St Depression": 0,
+    "Tinversion": 0,
+    "LVH": "N",
+    "Poor R Progression": "N",
+    "BBB": "N",
+    "FBS": 160,
+    "CR": 1.9,
+    "TG": 236,
+    "LDL": 141,
+    "HDL": 52,
+    "BUN": 31,
+    "ESR": 37,
+    "HB": 13,
+    "K": 3.9,
+    "Na": 140,
+    "WBC": 7400,
+    "Lymph": 21,
+    "Neut": 69,
+    "PLT": 175,
+    "EF-TTE": 50,
+    "Region RWMA": 0,
+    "VHD": "mild"
+   },
+   "result": {
+    "CAD": {
+     "p": 0.9707143766000629,
+     "status": "elevated",
+     "above_screen_threshold": true
+    },
+    "LAD": {
+     "p": 0.9139010491814284,
+     "status": "elevated",
+     "above_screen_threshold": true
+    },
+    "LCX": {
+     "p": 0.7557465746111081,
+     "status": "elevated",
+     "above_screen_threshold": true
+    },
+    "RCA": {
+     "p": 0.654803116990022,
+     "status": "uncertain",
+     "above_screen_threshold": true
+    }
+   }
+  }
+ ]
+}
